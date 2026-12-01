@@ -10,7 +10,7 @@
 
 ⚔️ Member of [L-team](https://l.xdsec.org/about.html)&nbsp;(2019) / [NeSE](https://nese.team/) (2023) 
 
-🧑‍💻 Binary Security Researcher / Network Device Sec / Static Program Analysis / Fuzzing Test / CTFer
+🧑‍💻 Binary Security Researcher / Edge NFV Security / Static Program Analysis / Agentic AI for Security / CTF Player
 
 ------
 
